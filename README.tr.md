@@ -14,7 +14,7 @@
 [![PWA](https://img.shields.io/badge/PWA-ready-5A0FC8?style=flat-square&logo=pwa)](#)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
-🌐 **Canlı:** [emirkoroglu.online](https://www.emirkoroglu.online)
+🌐 **Canlı:** [emirkoroglu.online](https://www.emirkoroglu.online) · [English](README.md)
 
 [Özellikler](#-özellikler) • [Ekran Görüntüleri](#-ekran-görüntüleri) • [Teknolojiler](#-teknolojiler) • [Kurulum](#-kurulum) • [API](#-api-endpoints)
 
@@ -237,9 +237,3 @@ MIT lisansı altındadır. Ayrıntılar için [LICENSE](LICENSE).
 
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EmirKoroglu3)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/emir-koroglu)
-
-<div align="center">
-
-⭐ Projeyi beğendiyseniz yıldız vermeyi unutmayın!
-
-</div>
